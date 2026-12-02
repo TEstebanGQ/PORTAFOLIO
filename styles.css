@@ -291,7 +291,7 @@ kbd {
 .realms dd { margin: 0; color: var(--vellum-dim); }
 
 /* Contacto */
-.contact { text-align: left; padding-bottom: clamp(120px, 18vh, 200px); }
+.contact { text-align: left; padding-bottom: 104px; }
 .contact-photo { display: flex; align-items: center; gap: 14px; margin: 0 0 28px; }
 .contact-photo img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 1px solid var(--brass); padding: 3px; background: var(--ink-2); }
 .contact-photo figcaption { color: var(--vellum-dim); font-style: italic; }
@@ -299,12 +299,10 @@ kbd {
 .contact > p { max-width: 46ch; margin: 28px 0 0; font-size: 1.2rem; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 
-.foot { padding: 28px var(--gutter) 120px; border-top: 1px solid var(--line); color: var(--vellum-dim); font-size: .9rem; }
-.foot p { margin: 0; }
 
 /* ---------- Sigilo del conjuro ---------- */
 .cast-sigil {
-  position: absolute; z-index: 15; pointer-events: none;
+  position: absolute; top: 0; left: 0; z-index: 15; pointer-events: none;
   width: 220px; height: 220px; opacity: 0;
   fill: none; stroke: var(--brass); stroke-width: 1.4;
 }

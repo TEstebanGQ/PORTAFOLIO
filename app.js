@@ -86,7 +86,6 @@
     ["#contacto-title", "Let’s talk"],
     [".contact > p", "I’m looking for a team building AI systems people actually use. If that’s yours, write to me."],
     [".contact-links .btn-primary", "Send me an email"],
-    [".foot p", "Handmade by Tomás González, no frameworks, in 2026."],
     [".contact-photo figcaption", "Tomás, Bucaramanga"],
     [".shell-launcher span", "Open console"],
   ];
